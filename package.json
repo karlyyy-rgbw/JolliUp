@@ -1,0 +1,20 @@
+{
+  "name": "jollismart",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build --base=./",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.1",
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@phosphor-icons/web": "^2.1.2",
+    "leaflet": "^1.9.4"
+  }
+}
